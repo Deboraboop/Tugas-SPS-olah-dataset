@@ -1,0 +1,10 @@
+{
+  "pork": "Zero padding memperhalus grid tampilan FFT, tetapi resolusi fisik tetap ditentukan durasi rekaman. Jendela Hann/Hamming/Blackman menurunkan kebocoran sidelobe dengan memperlebar mainlobe dibanding rectangular.",
+  "nh3h2": "Welch membandingkan distribusi daya respons pada sumbu indeks sampel. Karena dataset tidak menyediakan interval sampling waktu fisik, frekuensi dilaporkan sebagai cycles/sample (ternormalisasi), bukan Hz; puncak spektrum tidak boleh ditafsirkan sebagai frekuensi temporal atau komponen kimia tertentu.",
+  "ob": "DFT dihitung sepanjang 15 titik respons pada kenaikan tegangan pemanas 0,2 V. Sumbu spektrum dinyatakan sebagai cycles/V; ini adalah variasi respons sepanjang sweep tegangan, bukan frekuensi terhadap waktu dan bukan Hz.",
+  "explosives": "DFT merangkum energi transien menurut frekuensi, sedangkan empat statistik waktu mempertahankan level dan kemiringan respons. Akurasi silang pada grafik menunjukkan apakah representasi frekuensi membantu.",
+  "polymer": "Pita periodik pada STFT seharusnya berada di sekitar 1.5 siklus/jam untuk paparan 40 menit; drift lambat muncul dekat frekuensi nol dan tidak otomatis dibuang.",
+  "calibration": "Puncak sempit dapat menunjukkan perubahan berulang atau sample-and-hold; nilai saturasi -5000 dikeluarkan dari estimasi PSD, bukan dianggap respons sensor.",
+  "fruit": "FFT hanya dilakukan sesudah nilai diinterpolasi ke grid waktu seragam berdasarkan timestamp. Interpolasi tidak menambah informasi temporal dan membatasi interpretasi pada rentang sampling asli.",
+  "beef": "MA panjang menekan frekuensi tinggi lebih kuat tetapi menghaluskan tepi langkah; Gaussian memiliki roll-off halus dan mengurangi ripple yang muncul pada kernel rectangular."
+}

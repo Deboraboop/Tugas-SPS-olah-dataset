@@ -1,0 +1,17 @@
+dataset,model,accuracy_mean,accuracy_std,chance_accuracy,features,validation,r2,rmse,silhouette_mean,silhouette_per_chemical,invalid_files,invalid_file_count,saturation_threshold,files_audited,files_parsed,numeric_values_audited,saturation_values_audited
+beef,knn,0.6458333333333334,0.17731583287179814,0.40906785163541926,raw,leave-one-cut-out,,,,,,,,,,,
+beef,lda,0.7540165165165166,0.0770982184956638,0.40906785163541926,raw,leave-one-cut-out,,,,,,,,,,,
+pork,knn,0.9053206997084547,0.14207951660720278,0.14285714285714285,raw,leave-one-repeat-out,,,,,,,,,,,
+pork,lda,0.9179057337220603,0.14521588097884738,0.14285714285714285,raw,leave-one-repeat-out,,,,,,,,,,,
+nh3h2,ridge-log-peak-area,,,,"log1p(peak-baseline), positive response area",leave-one-mixture-out,0.9408443788478144,12.114921606335601,,,,,,,,,
+explosives,knn,0.5714285714285714,0.04579853348016987,0.5123469387755102,time-4-per-channel,stratified-5fold,,,,,,,,,,,
+explosives,lda,0.5714285714285714,0.045798533480169865,0.5123469387755102,time-4-per-channel,stratified-5fold,,,,,,,,,,,
+explosives,knn,0.6333333333333333,0.05995084910482937,0.5123469387755102,dft-8-bin-per-channel,stratified-5fold,,,,,,,,,,,
+explosives,lda,0.6214285714285714,0.048445214165180474,0.5123469387755102,dft-8-bin-per-channel,stratified-5fold,,,,,,,,,,,
+ob,knn,0.8884210526315789,0.057621364151226026,0.09100374843815079,raw-450,stratified-5fold,,,,,,,,,,,
+ob,lda,1.0,0.0,0.09100374843815079,raw-450,stratified-5fold,,,,,,,,,,,
+ob,knn,0.9894736842105264,0.02105263157894739,0.09100374843815079,SG-derivative-per-volt,stratified-5fold,,,,,,,,,,,
+ob,lda,1.0,0.0,0.09100374843815079,SG-derivative-per-volt,stratified-5fold,,,,,,,,,,,
+fruit,knn,0.5416666666666666,0.40008679613859344,0.3732651570489408,MOS+NIR summary,leave-one-commodity-out,,,,,,,,,,,
+fruit,lda,0.4666666666666666,0.4349329450233297,0.3732651570489408,MOS+NIR summary,leave-one-commodity-out,,,,,,,,,,,
+calibration,lda-hampel-sg,0.05825242718446602,0.0,0.07149589970779524,Hampel+SG,train-batch1-test-batch2,,,0.008793192373468312,"{np.str_('anqi'): 0.11532662701030857, np.str_('ben'): -0.022136497719379658, np.str_('bingtong'): 0.03959794238832178, np.str_('jiaben'): 0.023380307362668665, np.str_('jiaquan'): 0.028608615953614448, np.str_('silvyixi'): -0.020372211257195162, np.str_('siqingfunan'): 0.02830669348612189, np.str_('yibingcun'): 0.10029391757679652, np.str_('yichun'): -0.1288115455338876, np.str_('yiquan'): -0.0236954246939769, np.str_('yisuan'): 0.01887032909547704, np.str_('yisuanyizhi'): -0.024008040943998377, np.str_('zhengdingan'): -0.012224621734605106, np.str_('zhengjiwan'): -0.0025929861798022484}","[{'path': 'jiaozhdf\\20220415-yichun-30ppm-3.txt', 'saturation_values': 12246, 'numeric_values': 66884, 'saturation_fraction': 0.18309311644040427}, {'path': 'jiaozhdf\\20220419-siqingfunan-100ppm-2.txt', 'saturation_values': 12480, 'numeric_values': 66792, 'saturation_fraction': 0.18684872439813152}, {'path': 'jiaozhdf\\20220426-anqi-30ppm-1.txt', 'saturation_values': 20943, 'numeric_values': 66838, 'saturation_fraction': 0.31333971692749635}, {'path': 'jiaozhdf\\20220429-yiquan-100ppm-5.txt', 'saturation_values': 46956, 'numeric_values': 66884, 'saturation_fraction': 0.7020513127205311}]",4.0,0.01,419.0,419.0,28031204.0,92781.0

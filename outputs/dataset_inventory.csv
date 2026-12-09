@@ -1,0 +1,9 @@
+dataset,fs_hz,sample_axis,sampling_interval_s,samples_per_record,channels,records,labels,validation_unit,matched_files,sampled_files,nan_values,gangguan_yang_terlihat
+beef,0.016666666666666666,time,60.0,,11,12,4 kelas kesegaran,potongan daging,1,1,0,derau pita lebar; langkah mendadak
+pork,0.5,time,2.0,60.0,8,420,7 komposisi,ulangan,840,500,0,kuantisasi kasar dan sinyal tangga
+nh3h2,,campuran,,,10,35,konsentrasi NH3/H2 (ppm),campuran,1,1,0,pulsa campuran
+explosives,1.0,time,1.0,,6,420,kelas bahan peledak,rekaman,2,2,1260,transien cepat dan gangguan fasa
+polymer,0.03333333333333333,time,30.0,3804.0,56,1,siklus paparan periodik,siklus paparan,1,1,56,drift dan paparan periodik
+ob,,tegangan pemanas (V),,15.0,30,99,jenis bau,ulangan,2,2,0,sinyal pendek 15 tegangan
+calibration,1.0,time,1.0,,39,418,identitas bahan kimia,batch,420,420,3656250,"dropout impulsif, saturasi -5000, sample-and-hold"
+fruit,,timestamp tidak seragam,,,7,276,3 kelas kematangan; MOS + 6 NIR,buah/komoditas,40,40,0,cuplikan tidak seragam

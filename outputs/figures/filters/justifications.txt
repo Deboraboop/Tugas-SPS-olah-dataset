@@ -1,0 +1,15 @@
+beef: Perbandingan Beef memakai kanal MQ2: MA(15), MA(61), dan Gaussian σ=4 ditampilkan bersama sinyal mentah. MA(15) memberi penghalusan lebih ringan dan lebih menjaga perubahan lokal; MA(61) menekan variasi frekuensi tinggi lebih kuat tetapi berisiko meratakan tepi/langkah; Gaussian σ=4 memberi penghalusan berbobot dengan roll-off lebih halus. Pilihan terbaik ditentukan dari bentuk sinyal dan bukan diasumsikan meningkatkan akurasi.
+
+pork: SG(11,2) halus tanpa menghapus tangga kuantisasi secara berlebihan sehingga kuantisasi kasar tetap dapat dibedakan.
+
+nh3h2: SG mempertahankan bentuk pulsa campuran secara lebih kontinu, sedangkan median lebih agresif terhadap lonjakan pendek.
+
+explosives: filtfilt dipilih untuk fitur waktu karena respons transien dipertahankan tanpa geseran fasa IIR kausal.
+
+polymer: Turunan SG mengurangi amplifikasi derau pada onset, sedangkan beda pusat langsung bereaksi tetapi lebih bising.
+
+ob: Turunan SG meredam derau pada deret pendek; beda pusat menjadi pembanding langsung. Keduanya dihitung terhadap kenaikan tegangan 0,2 V, bukan indeks sampel.
+
+calibration: Hampel menekan dropout impulsif; SG meredam derau halus. Saturasi -5000 dipertahankan sebagai celah tidak valid, tidak diinterpolasi atau difilter.
+
+fruit: Resampling dilakukan sebelum FFT; median digunakan sebagai alternatif untuk lonjakan tanpa mengubah urutan sesi.

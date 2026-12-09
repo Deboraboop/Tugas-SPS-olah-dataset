@@ -1,0 +1,3 @@
+threshold_mad,cycle_length_samples,cycle_phase_samples,expected_cycles,detected_cycles,missed_cycles,false_onsets,template_correlation_peak,template_correlation_median
+3,80,39,48,19,29,22,0.7243734320682617,-0.0016901984097963056
+6,80,39,48,13,35,12,0.7243734320682617,-0.0016901984097963056

@@ -1,0 +1,39 @@
+﻿# Python environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secret files
+.env
+.env.*
+!.env.example
+
+# Rust build files
+**/target/
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# macOS metadata
+__MACOSX/
+**/__MACOSX/
+.DS_Store
+**/.DS_Store
+
+# IDE configuration
+.idea/
+**/.idea/
+.vscode/
+
+# Temporary files
+*.tmp
+*.bak

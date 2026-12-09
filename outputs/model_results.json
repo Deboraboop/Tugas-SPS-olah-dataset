@@ -1,0 +1,194 @@
+[
+  {
+    "dataset": "beef",
+    "model": "knn",
+    "accuracy_mean": 0.6458333333333334,
+    "accuracy_std": 0.17731583287179814,
+    "chance_accuracy": 0.40906785163541926,
+    "features": "raw",
+    "validation": "leave-one-cut-out"
+  },
+  {
+    "dataset": "beef",
+    "model": "lda",
+    "accuracy_mean": 0.7540165165165166,
+    "accuracy_std": 0.0770982184956638,
+    "chance_accuracy": 0.40906785163541926,
+    "features": "raw",
+    "validation": "leave-one-cut-out"
+  },
+  {
+    "dataset": "pork",
+    "model": "knn",
+    "accuracy_mean": 0.9053206997084547,
+    "accuracy_std": 0.14207951660720278,
+    "chance_accuracy": 0.14285714285714285,
+    "features": "raw",
+    "validation": "leave-one-repeat-out"
+  },
+  {
+    "dataset": "pork",
+    "model": "lda",
+    "accuracy_mean": 0.9179057337220603,
+    "accuracy_std": 0.14521588097884738,
+    "chance_accuracy": 0.14285714285714285,
+    "features": "raw",
+    "validation": "leave-one-repeat-out"
+  },
+  {
+    "dataset": "nh3h2",
+    "model": "ridge-log-peak-area",
+    "r2": 0.9408443788478144,
+    "rmse": 12.114921606335601,
+    "validation": "leave-one-mixture-out",
+    "features": "log1p(peak-baseline), positive response area"
+  },
+  {
+    "dataset": "explosives",
+    "model": "knn",
+    "features": "time-4-per-channel",
+    "accuracy_mean": 0.5714285714285714,
+    "accuracy_std": 0.04579853348016987,
+    "chance_accuracy": 0.5123469387755102,
+    "validation": "stratified-5fold"
+  },
+  {
+    "dataset": "explosives",
+    "model": "lda",
+    "features": "time-4-per-channel",
+    "accuracy_mean": 0.5714285714285714,
+    "accuracy_std": 0.045798533480169865,
+    "chance_accuracy": 0.5123469387755102,
+    "validation": "stratified-5fold"
+  },
+  {
+    "dataset": "explosives",
+    "model": "knn",
+    "features": "dft-8-bin-per-channel",
+    "accuracy_mean": 0.6333333333333333,
+    "accuracy_std": 0.05995084910482937,
+    "chance_accuracy": 0.5123469387755102,
+    "validation": "stratified-5fold"
+  },
+  {
+    "dataset": "explosives",
+    "model": "lda",
+    "features": "dft-8-bin-per-channel",
+    "accuracy_mean": 0.6214285714285714,
+    "accuracy_std": 0.048445214165180474,
+    "chance_accuracy": 0.5123469387755102,
+    "validation": "stratified-5fold"
+  },
+  {
+    "dataset": "ob",
+    "model": "knn",
+    "features": "raw-450",
+    "accuracy_mean": 0.8884210526315789,
+    "accuracy_std": 0.057621364151226026,
+    "chance_accuracy": 0.09100374843815079,
+    "validation": "stratified-5fold"
+  },
+  {
+    "dataset": "ob",
+    "model": "lda",
+    "features": "raw-450",
+    "accuracy_mean": 1.0,
+    "accuracy_std": 0.0,
+    "chance_accuracy": 0.09100374843815079,
+    "validation": "stratified-5fold"
+  },
+  {
+    "dataset": "ob",
+    "model": "knn",
+    "features": "SG-derivative-per-volt",
+    "accuracy_mean": 0.9894736842105264,
+    "accuracy_std": 0.02105263157894739,
+    "chance_accuracy": 0.09100374843815079,
+    "validation": "stratified-5fold"
+  },
+  {
+    "dataset": "ob",
+    "model": "lda",
+    "features": "SG-derivative-per-volt",
+    "accuracy_mean": 1.0,
+    "accuracy_std": 0.0,
+    "chance_accuracy": 0.09100374843815079,
+    "validation": "stratified-5fold"
+  },
+  {
+    "dataset": "fruit",
+    "model": "knn",
+    "accuracy_mean": 0.5416666666666666,
+    "accuracy_std": 0.40008679613859344,
+    "chance_accuracy": 0.3732651570489408,
+    "features": "MOS+NIR summary",
+    "validation": "leave-one-commodity-out"
+  },
+  {
+    "dataset": "fruit",
+    "model": "lda",
+    "accuracy_mean": 0.4666666666666666,
+    "accuracy_std": 0.4349329450233297,
+    "chance_accuracy": 0.3732651570489408,
+    "features": "MOS+NIR summary",
+    "validation": "leave-one-commodity-out"
+  },
+  {
+    "dataset": "calibration",
+    "model": "lda-hampel-sg",
+    "accuracy_mean": 0.05825242718446602,
+    "accuracy_std": 0.0,
+    "validation": "train-batch1-test-batch2",
+    "chance_accuracy": 0.07149589970779524,
+    "features": "Hampel+SG",
+    "silhouette_mean": 0.008793192373468312,
+    "silhouette_per_chemical": {
+      "anqi": 0.11532662701030857,
+      "ben": -0.022136497719379658,
+      "bingtong": 0.03959794238832178,
+      "jiaben": 0.023380307362668665,
+      "jiaquan": 0.028608615953614448,
+      "silvyixi": -0.020372211257195162,
+      "siqingfunan": 0.02830669348612189,
+      "yibingcun": 0.10029391757679652,
+      "yichun": -0.1288115455338876,
+      "yiquan": -0.0236954246939769,
+      "yisuan": 0.01887032909547704,
+      "yisuanyizhi": -0.024008040943998377,
+      "zhengdingan": -0.012224621734605106,
+      "zhengjiwan": -0.0025929861798022484
+    },
+    "invalid_files": [
+      {
+        "path": "jiaozhdf\\20220415-yichun-30ppm-3.txt",
+        "saturation_values": 12246,
+        "numeric_values": 66884,
+        "saturation_fraction": 0.18309311644040427
+      },
+      {
+        "path": "jiaozhdf\\20220419-siqingfunan-100ppm-2.txt",
+        "saturation_values": 12480,
+        "numeric_values": 66792,
+        "saturation_fraction": 0.18684872439813152
+      },
+      {
+        "path": "jiaozhdf\\20220426-anqi-30ppm-1.txt",
+        "saturation_values": 20943,
+        "numeric_values": 66838,
+        "saturation_fraction": 0.31333971692749635
+      },
+      {
+        "path": "jiaozhdf\\20220429-yiquan-100ppm-5.txt",
+        "saturation_values": 46956,
+        "numeric_values": 66884,
+        "saturation_fraction": 0.7020513127205311
+      }
+    ],
+    "invalid_file_count": 4,
+    "saturation_threshold": 0.01,
+    "files_audited": 419,
+    "files_parsed": 419,
+    "numeric_values_audited": 28031204,
+    "saturation_values_audited": 92781
+  }
+]
